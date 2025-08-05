@@ -1,0 +1,49 @@
+index:
+    favicon: ./presentation-icon-vector.jpg
+    title: Apresentações
+
+# Configuration for the slides
+slides:
+    # Charset of the slides: string
+    # (see https://revealjs.com/markdown/#external-markdown)
+    charset: utf-8
+
+    # Favicon of the slides: file path or public url to favicon file
+    favicon: ./presentation-icon-vector.jpg
+
+    # Theme for syntax highlighting of code fragments on the slides: file path
+    # to CSS file, public url to CSS file, or one of the highlight.js built-in
+    # themes such as `monokai`, `obsidian`, `tokyo-night-dark`, `vs`, ...
+    # (see https://highlightjs.org/examples)
+    highlight_theme: monokai
+
+    # Separator to determine notes of the slide: regexp
+    # (see https://revealjs.com/markdown/#external-markdown)
+    separator_notes: "^Note:"
+
+    # Separator to determine end current/begin new vertical slide: regexp
+    # (see https://revealjs.com/markdown/#external-markdown)
+    separator_vertical: ^\s*<!--v-->\s*$
+
+    # Separator to determine end current/begin new slide: regexp
+    # (see https://revealjs.com/markdown/#external-markdown)
+    separator: ^\s*<!--s-->\s*$
+
+    # Jinja 2 template to generate index HTML: file path to Jinja2 file
+    # template: ./example.jinja
+
+    # Theme of the slides: file path to CSS file, public url to CSS file, or one
+    # of the reveal.js themes such as `black`, `white`, `league`, `solarized`,
+    # `dracula`, ... (see https://revealjs.com/themes/)
+    theme: solarized
+
+revealjs:
+    height: 1080
+    width: 1920
+
+plugins:
+    - name: RevealMermaid
+      extra_javascript:
+          - https://cdn.jsdelivr.net/npm/reveal.js-mermaid-plugin/plugin/mermaid/mermaid.min.js
+    - extra_javascript:
+          - https://cdn.jsdelivr.net/npm/reveal-plantuml/dist/reveal-plantuml.min.js
