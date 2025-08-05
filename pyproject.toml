@@ -8,6 +8,7 @@ authors = [
 readme = "README.md"
 requires-python = "3.13.1"
 dependencies = [
+    "mkslides (>=1.0.10,<2.0.0)"
 ]
 
 
